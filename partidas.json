@@ -1,5 +1,4 @@
 [
-  
   {
     "fecha": "10/09/2026",
     "equipo1": {
@@ -88,6 +87,32 @@
     "equipo2": {
       "jugador1": "Lucas",
       "jugador2": "Pablo",
+      "puntos": 1
+    }
+  },
+  {
+    "fecha": "29/10/2026",
+    "equipo1": {
+      "jugador1": "Pablo",
+      "jugador2": "Miguel",
+      "puntos": 2
+    },
+    "equipo2": {
+      "jugador1": "Lucas",
+      "jugador2": "Nico",
+      "puntos": 0
+    }
+  },
+  {
+    "fecha": "02/11/2026",
+    "equipo1": {
+      "jugador1": "Pablo",
+      "jugador2": "Daniel",
+      "puntos": 2
+    },
+    "equipo2": {
+      "jugador1": "Miguel",
+      "jugador2": "Lucas",
       "puntos": 1
     }
   }
